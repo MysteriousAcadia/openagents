@@ -1,0 +1,21 @@
+{
+  "name": "openagents",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Decentralized AI Agent Network via ENS — ETH Online 2026",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "clean": "turbo run clean"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.2"
+  },
+  "packageManager": "pnpm@10.21.0",
+  "engines": {
+    "node": ">=20"
+  }
+}
