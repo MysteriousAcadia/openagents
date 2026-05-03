@@ -1,0 +1,44 @@
+# dependencies
+node_modules/
+.pnpm-store/
+npm-shrinkwrap.json
+
+# build outputs
+dist/
+build/
+.tsc/
+*.tsbuildinfo
+
+# test
+coverage/
+.nyc_output/
+
+# logs
+*.log
+log/
+logs/
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# TypeScript
+*.d.ts
+
+# Misc
+.turbo/
+.cache/
+Thumbs.db
