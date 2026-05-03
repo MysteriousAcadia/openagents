@@ -1,6 +1,6 @@
 "use client";
 
-import { http, createConfig } from "wagmi";
+import { http } from "wagmi";
 import { sepolia } from "wagmi/chains";
 import { getDefaultConfig } from "@rainbow-me/rainbowkit";
 
@@ -12,5 +12,5 @@ export const wagmiConfig = getDefaultConfig({
   transports: {
     [sepolia.id]: http(process.env["NEXT_PUBLIC_RPC_URL"] ?? ""),
   },
-  ssr: true,
+  ssr: false,
 });
